@@ -16,6 +16,8 @@ flowchart TD
  V --> C
 ```
 
+**Актуальное уточнение (18.12.2026):** схема выше — кластерный режим. Основной MVP теперь автономный телефон (local-first), координатор опционален. [Обзор AGI/ASI](09-agi-asi-experience-optimization.md).
+
 ## Документы
 | Файл | Содержание |
 |---|---|
@@ -29,6 +31,8 @@ flowchart TD
 | [06-prior-art.md](06-prior-art.md) | Научные аналоги и готовые реализации |
 | [07-experiments.md](07-experiments.md) | Проверяемые гипотезы и экспериментальный план |
 | [08-roadmap.md](08-roadmap.md) | Последовательность развития |
+| [09-agi-asi-experience-optimization.md](09-agi-asi-experience-optimization.md) | AU, HDI, CCS, HSI, DIC, RIO, AID и эксперимент CDL |
+| [Итерация 002](iterations/2026-12-18-002-agi-asi-experience-optimization.md) | Переход к оптимизации решения на основе опыта |
 | [iterations/2026-12-16-001-parallelism-foundations.md](iterations/2026-12-16-001-parallelism-foundations.md) | История перехода к изучению Transformer и параллелизма |
 
 Связь с [историей ВКР](../research-journey/README.md), [опытом](../research-journey/EXPERIENCE.md), [AGI](https://github.com/denis-linux/AGI) и [NeuroProcessor](https://github.com/denis-linux/neuroprocessor).
