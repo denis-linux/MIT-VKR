@@ -25,3 +25,5 @@
 - [x] Обзор системных аналогов AIOS/StarPU/MemGPT/Voyager/RouteLLM/Ray/LinguaLinked/EdgeShard.
 - [ ] Сборка минимального baseline llama.cpp + SQLite FTS5 + AEM + проверенные инструменты; проверить версии, ресурсы, лицензии.
 - [ ] Сравнение с AIOS на Linux; сравнить AEM с eviction LRU/TinyLFU и full memory; HEFT/StarPU-inspired scheduling vs static после локального MVP.
+
+- [ ] EES/1: поиск готовых геометрических методов pruning; сравнение с magnitude/random/structured pruning, абляция AEM; фиксированный бюджет и независимый тест.

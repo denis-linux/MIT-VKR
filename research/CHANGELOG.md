@@ -30,3 +30,5 @@
 ## 2026-12-18 — reuse-first, итерация 005
 - [Матрица системных аналогов](../mobile-brain/12-reuse-first-system-architecture.md), решение использовать готовые компоненты вместо переписывания runtime.
 - [Итерация](iterations/2026-12-18-005-reuse-first-system-architecture.md), [шаг 17](../research-journey/17-reuse-first-systems.md). Статус: обзор; внешние реализации не испытывались.
+
+- 2026-12-18 / 006 — [EES: синтез опыта и геометрическая гипотеза](iterations/2026-12-18-006-expert-experience-synthesis.md). Концепция, без новых измерений.
