@@ -32,3 +32,5 @@
 - [Итерация](iterations/2026-12-18-005-reuse-first-system-architecture.md), [шаг 17](../research-journey/17-reuse-first-systems.md). Статус: обзор; внешние реализации не испытывались.
 
 - 2026-12-18 / 006 — [EES: синтез опыта и геометрическая гипотеза](iterations/2026-12-18-006-expert-experience-synthesis.md). Концепция, без новых измерений.
+
+- 2026-12-18 — [007 RDI](iterations/2026-12-18-007-result-driven-intelligence.md): план эксперимента, без новых измерений.

@@ -48,3 +48,5 @@ flowchart TD
 
 ## EES — синтез научного опыта
 [Итерация 006](research/iterations/2026-12-18-006-expert-experience-synthesis.md): геометрическая оптимизация + отбор эталонов, проверяемая гипотеза.
+
+- [RDI/1 — подбор минимально достаточной конфигурации под результат](research/iterations/2026-12-18-007-result-driven-intelligence.md) — план эксперимента.

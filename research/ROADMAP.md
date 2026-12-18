@@ -27,3 +27,4 @@
 - [ ] Сравнение с AIOS на Linux; сравнить AEM с eviction LRU/TinyLFU и full memory; HEFT/StarPU-inspired scheduling vs static после локального MVP.
 
 - [ ] EES/1: поиск готовых геометрических методов pruning; сравнение с magnitude/random/structured pruning, абляция AEM; фиксированный бюджет и независимый тест.
+- [ ] RDI/1: [конечный поиск конфигураций и переключение при тупике](iterations/2026-12-18-007-result-driven-intelligence.md); сравнение при равном бюджете после локального baseline.
