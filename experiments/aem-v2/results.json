@@ -1,0 +1,450 @@
+{
+  "scope": "Digits 8x8; no LLM, physical phone, tool execution, energy or peak RSS measurement.",
+  "hardware": "x86_64",
+  "system": "Linux",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "tests": {
+    "tiny_brute_force": "pass",
+    "workspace_cap_mode_selection": "pass",
+    "dense_stream_exact_deletions_all_splits": "pass",
+    "route_numpy_equivalence": "pass"
+  },
+  "seeds": [
+    13,
+    37,
+    71
+  ],
+  "selector_timing": "median 3 calls, allocation and construction included",
+  "route_timing": "per call p50/p95 incl ctypes boundary, warm; no input encoding or archive/LLM",
+  "rows": [
+    {
+      "seed": 13,
+      "budget": 1203,
+      "fraction": 1.0,
+      "accuracy": 0.9814814814814815,
+      "p50_us": 6.56,
+      "p95_us": 6.769499999999998,
+      "payload_bytes": 78195,
+      "samples": 1782
+    },
+    {
+      "seed": 13,
+      "budget": 602,
+      "fraction": 0.5004156275976724,
+      "accuracy": 0.968013468013468,
+      "p50_us": 3.996,
+      "p95_us": 4.196,
+      "payload_bytes": 39130,
+      "samples": 1782
+    },
+    {
+      "seed": 13,
+      "budget": 241,
+      "fraction": 0.200332502078138,
+      "accuracy": 0.9595959595959596,
+      "p50_us": 2.274,
+      "p95_us": 2.434,
+      "payload_bytes": 15665,
+      "samples": 1782
+    },
+    {
+      "seed": 13,
+      "budget": 60,
+      "fraction": 0.04987531172069826,
+      "accuracy": 0.9444444444444444,
+      "p50_us": 1.302,
+      "p95_us": 1.412,
+      "payload_bytes": 3900,
+      "samples": 1782,
+      "selector_dense": {
+        "ms_median": 12.982458,
+        "ms_samples": [
+          12.836801,
+          12.982458,
+          13.129365
+        ],
+        "distance_calls": 723003,
+        "workspace_bytes": 2910057,
+        "rescanned_rows": 6908
+      },
+      "selector_stream": {
+        "ms_median": 26.751174,
+        "ms_samples": [
+          26.044965,
+          27.610351,
+          26.751174
+        ],
+        "distance_calls": 4182620,
+        "workspace_bytes": 15639,
+        "rescanned_rows": 6908
+      }
+    },
+    {
+      "seed": 37,
+      "budget": 1203,
+      "fraction": 1.0,
+      "accuracy": 0.9915824915824916,
+      "p50_us": 6.549,
+      "p95_us": 6.77,
+      "payload_bytes": 78195,
+      "samples": 1782
+    },
+    {
+      "seed": 37,
+      "budget": 602,
+      "fraction": 0.5004156275976724,
+      "accuracy": 0.9915824915824916,
+      "p50_us": 3.986,
+      "p95_us": 4.195549999999998,
+      "payload_bytes": 39130,
+      "samples": 1782
+    },
+    {
+      "seed": 37,
+      "budget": 241,
+      "fraction": 0.200332502078138,
+      "accuracy": 0.9747474747474747,
+      "p50_us": 2.303,
+      "p95_us": 2.484,
+      "payload_bytes": 15665,
+      "samples": 1782
+    },
+    {
+      "seed": 37,
+      "budget": 60,
+      "fraction": 0.04987531172069826,
+      "accuracy": 0.9562289562289562,
+      "p50_us": 1.302,
+      "p95_us": 1.442,
+      "payload_bytes": 3900,
+      "samples": 1782,
+      "selector_dense": {
+        "ms_median": 12.638577,
+        "ms_samples": [
+          12.424578,
+          13.502261,
+          12.638577
+        ],
+        "distance_calls": 723003,
+        "workspace_bytes": 2910057,
+        "rescanned_rows": 6821
+      },
+      "selector_stream": {
+        "ms_median": 26.817563,
+        "ms_samples": [
+          27.020224,
+          25.251916,
+          26.817563
+        ],
+        "distance_calls": 4183270,
+        "workspace_bytes": 15639,
+        "rescanned_rows": 6821
+      }
+    },
+    {
+      "seed": 71,
+      "budget": 1203,
+      "fraction": 1.0,
+      "accuracy": 0.9865319865319865,
+      "p50_us": 6.62,
+      "p95_us": 6.89,
+      "payload_bytes": 78195,
+      "samples": 1782
+    },
+    {
+      "seed": 71,
+      "budget": 602,
+      "fraction": 0.5004156275976724,
+      "accuracy": 0.9781144781144782,
+      "p50_us": 3.976,
+      "p95_us": 4.195549999999998,
+      "payload_bytes": 39130,
+      "samples": 1782
+    },
+    {
+      "seed": 71,
+      "budget": 241,
+      "fraction": 0.200332502078138,
+      "accuracy": 0.9764309764309764,
+      "p50_us": 2.264,
+      "p95_us": 2.47395,
+      "payload_bytes": 15665,
+      "samples": 1782
+    },
+    {
+      "seed": 71,
+      "budget": 60,
+      "fraction": 0.04987531172069826,
+      "accuracy": 0.9562289562289562,
+      "p50_us": 1.282,
+      "p95_us": 1.382,
+      "payload_bytes": 3900,
+      "samples": 1782,
+      "selector_dense": {
+        "ms_median": 13.599806,
+        "ms_samples": [
+          13.738441,
+          12.816922,
+          13.599806
+        ],
+        "distance_calls": 723003,
+        "workspace_bytes": 2910057,
+        "rescanned_rows": 6773
+      },
+      "selector_stream": {
+        "ms_median": 26.215999,
+        "ms_samples": [
+          26.215999,
+          24.275464,
+          28.82759
+        ],
+        "distance_calls": 4144081,
+        "workspace_bytes": 15639,
+        "rescanned_rows": 6773
+      }
+    }
+  ],
+  "gate_protocol": "fit digit 0..7, 25% calibration plus digit 8 calibration. Threshold grid seeks max known coverage with <=1% accepted known error and <=5% unknown8 acceptance on calibration. Fixed 20% fit prototypes; digit 9 never used to fit/tune. Test known/unknown8/unknown9 separately. Splits overlap.",
+  "gates": [
+    {
+      "seed": 13,
+      "calibration_gate": [
+        562,
+        3
+      ],
+      "known_cal": {
+        "count": 242,
+        "accepted": 171,
+        "coverage": 0.7066115702479339,
+        "accepted_errors": 0,
+        "accepted_accuracy": 1.0,
+        "correct_accepted_fraction": 0.7066115702479339
+      },
+      "unknown8_cal": {
+        "count": 116,
+        "accepted": 5,
+        "coverage": 0.04310344827586207,
+        "accepted_errors": 5,
+        "accepted_accuracy": 0.0,
+        "correct_accepted_fraction": 0.0
+      },
+      "test": {
+        "known_test": {
+          "gated": {
+            "count": 477,
+            "accepted": 318,
+            "coverage": 0.6666666666666666,
+            "accepted_errors": 0,
+            "accepted_accuracy": 1.0,
+            "correct_accepted_fraction": 0.6666666666666666
+          },
+          "unconditional": {
+            "count": 477,
+            "accepted": 477,
+            "coverage": 1.0,
+            "accepted_errors": 16,
+            "accepted_accuracy": 0.9664570230607966,
+            "correct_accepted_fraction": 0.9664570230607966
+          }
+        },
+        "unknown8_test": {
+          "gated": {
+            "count": 58,
+            "accepted": 0,
+            "coverage": 0.0,
+            "accepted_errors": 0,
+            "accepted_accuracy": null,
+            "correct_accepted_fraction": 0.0
+          },
+          "unconditional": {
+            "count": 58,
+            "accepted": 58,
+            "coverage": 1.0,
+            "accepted_errors": 58,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          }
+        },
+        "unknown9_never_tuned": {
+          "gated": {
+            "count": 180,
+            "accepted": 4,
+            "coverage": 0.022222222222222223,
+            "accepted_errors": 4,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          },
+          "unconditional": {
+            "count": 180,
+            "accepted": 180,
+            "coverage": 1.0,
+            "accepted_errors": 180,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 37,
+      "calibration_gate": [
+        734,
+        421
+      ],
+      "known_cal": {
+        "count": 242,
+        "accepted": 193,
+        "coverage": 0.7975206611570248,
+        "accepted_errors": 0,
+        "accepted_accuracy": 1.0,
+        "correct_accepted_fraction": 0.7975206611570248
+      },
+      "unknown8_cal": {
+        "count": 116,
+        "accepted": 4,
+        "coverage": 0.034482758620689655,
+        "accepted_errors": 4,
+        "accepted_accuracy": 0.0,
+        "correct_accepted_fraction": 0.0
+      },
+      "test": {
+        "known_test": {
+          "gated": {
+            "count": 477,
+            "accepted": 389,
+            "coverage": 0.8155136268343816,
+            "accepted_errors": 0,
+            "accepted_accuracy": 1.0,
+            "correct_accepted_fraction": 0.8155136268343816
+          },
+          "unconditional": {
+            "count": 477,
+            "accepted": 477,
+            "coverage": 1.0,
+            "accepted_errors": 4,
+            "accepted_accuracy": 0.9916142557651991,
+            "correct_accepted_fraction": 0.9916142557651991
+          }
+        },
+        "unknown8_test": {
+          "gated": {
+            "count": 58,
+            "accepted": 4,
+            "coverage": 0.06896551724137931,
+            "accepted_errors": 4,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          },
+          "unconditional": {
+            "count": 58,
+            "accepted": 58,
+            "coverage": 1.0,
+            "accepted_errors": 58,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          }
+        },
+        "unknown9_never_tuned": {
+          "gated": {
+            "count": 180,
+            "accepted": 5,
+            "coverage": 0.027777777777777776,
+            "accepted_errors": 5,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          },
+          "unconditional": {
+            "count": 180,
+            "accepted": 180,
+            "coverage": 1.0,
+            "accepted_errors": 180,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 71,
+      "calibration_gate": [
+        1142,
+        460
+      ],
+      "known_cal": {
+        "count": 242,
+        "accepted": 206,
+        "coverage": 0.8512396694214877,
+        "accepted_errors": 0,
+        "accepted_accuracy": 1.0,
+        "correct_accepted_fraction": 0.8512396694214877
+      },
+      "unknown8_cal": {
+        "count": 116,
+        "accepted": 5,
+        "coverage": 0.04310344827586207,
+        "accepted_errors": 5,
+        "accepted_accuracy": 0.0,
+        "correct_accepted_fraction": 0.0
+      },
+      "test": {
+        "known_test": {
+          "gated": {
+            "count": 477,
+            "accepted": 414,
+            "coverage": 0.8679245283018868,
+            "accepted_errors": 0,
+            "accepted_accuracy": 1.0,
+            "correct_accepted_fraction": 0.8679245283018868
+          },
+          "unconditional": {
+            "count": 477,
+            "accepted": 477,
+            "coverage": 1.0,
+            "accepted_errors": 10,
+            "accepted_accuracy": 0.9790356394129979,
+            "correct_accepted_fraction": 0.9790356394129979
+          }
+        },
+        "unknown8_test": {
+          "gated": {
+            "count": 58,
+            "accepted": 9,
+            "coverage": 0.15517241379310345,
+            "accepted_errors": 9,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          },
+          "unconditional": {
+            "count": 58,
+            "accepted": 58,
+            "coverage": 1.0,
+            "accepted_errors": 58,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          }
+        },
+        "unknown9_never_tuned": {
+          "gated": {
+            "count": 180,
+            "accepted": 28,
+            "coverage": 0.15555555555555556,
+            "accepted_errors": 28,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          },
+          "unconditional": {
+            "count": 180,
+            "accepted": 180,
+            "coverage": 1.0,
+            "accepted_errors": 180,
+            "accepted_accuracy": 0.0,
+            "correct_accepted_fraction": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

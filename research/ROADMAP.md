@@ -17,3 +17,7 @@
 - [x] Пилот AEM/CCV на 1-NN Digits.
 - [ ] AEM на корпусе команд MiniAI, неизвестные классы, независимая временная/семейная выборка.
 - [ ] Bounded-memory селектор и C11 router на телефоне: RSS, p95, J/task, архив/fallback.
+
+- [x] C11 AEM dense/stream, точная эквивалентность и cap выбора, Digits.
+- [x] Пилот отказа unknown на Digits (часть test нарушает порог, не годится для автономной авторизации).
+- [ ] Корпус реальных MiniAI-команд с непересекающимися семействами, typed verifier, hot/cold index, end-to-end CPU/Android бенчмарк.

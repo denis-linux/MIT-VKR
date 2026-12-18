@@ -19,3 +19,6 @@
 
 - [x] Пилот AEM на Digits (не мобильный тест).
 - [ ] Реальные команды MiniAI, C11 и ограниченная память селектора, затем Android.
+
+- [x] C11 bounded-memory селектор и прототипный router на Digits.
+- [ ] Независимый verifier мобильных команд, безопасный отказ unknown, hot/cold и FNA/CCS fallback. Реальный Android-пилот.

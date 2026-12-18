@@ -41,3 +41,6 @@ flowchart TD
 
 ## AEM — адаптивная память опыта
 [Исследование и результаты](10-adaptive-experience-memory.md) · [Итерация 003](iterations/2026-12-18-003-vorontsov-adaptive-experience-memory.md) · [Пилот](../experiments/voron-memory/README.md).
+
+## AEM v2
+[Полная поэтапная архитектура](11-aem-v2-architecture.md) · [Итерация 004](iterations/2026-12-18-004-aem-v2-bounded-memory.md) · [C11-пилот](../experiments/aem-v2/README.md).
