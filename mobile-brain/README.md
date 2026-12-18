@@ -44,3 +44,6 @@ flowchart TD
 
 ## AEM v2
 [Полная поэтапная архитектура](11-aem-v2-architecture.md) · [Итерация 004](iterations/2026-12-18-004-aem-v2-bounded-memory.md) · [C11-пилот](../experiments/aem-v2/README.md).
+
+## Системные аналоги
+[Reuse-first: готовые решения](12-reuse-first-system-architecture.md) · [Итерация 005](iterations/2026-12-18-005-reuse-first-system-architecture.md).

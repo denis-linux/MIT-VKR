@@ -1,0 +1,2 @@
+# Итерация 005 — reuse-first system architecture
+18.12.2026. Сопоставлены AIOS/StarPU/MemGPT/Voyager/RouteLLM/Ray/LinguaLinked и компонентные решения со всей архитектурой MDI/AEM. [Матрица аналогов, ограничения и план сборки](../12-reuse-first-system-architecture.md). Обзор документации и публикаций, не тест сторонних runtime. Вывод: начать с llama.cpp + SQLite FTS5 + C11 AEM + готовые инструменты, переносить системные алгоритмы вместо переписывания.

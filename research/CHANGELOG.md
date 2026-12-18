@@ -26,3 +26,7 @@
 - [Архитектура](../mobile-brain/11-aem-v2-architecture.md) с оптимизацией 14 этапов, контракты хранения и версионирование.
 - C11 dense и streaming с доказанным совпадением последовательностей в трёх разбиениях, 186× уменьшение явной workspace, ~2× время отбора. Гейт unknown не выдержал калибровочную цель в отдельных тестах, результат сохранён.
 - [Итерация](iterations/2026-12-18-004-aem-v2-bounded-memory.md), [пилот](../experiments/aem-v2/README.md), шаг 16. Телефон/LLM не испытаны.
+
+## 2026-12-18 — reuse-first, итерация 005
+- [Матрица системных аналогов](../mobile-brain/12-reuse-first-system-architecture.md), решение использовать готовые компоненты вместо переписывания runtime.
+- [Итерация](iterations/2026-12-18-005-reuse-first-system-architecture.md), [шаг 17](../research-journey/17-reuse-first-systems.md). Статус: обзор; внешние реализации не испытывались.

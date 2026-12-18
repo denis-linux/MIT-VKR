@@ -21,6 +21,7 @@
 - [14. AGI/ASI: оптимизация решения на основе опыта](14-agi-asi-experience.md)
 - [15. Воронцов + MDI: адаптивная память опыта](15-vorontsov-adaptive-experience.md)
 - [16. AEM v2: ограничение рабочей памяти](16-aem-v2-bounded-memory.md)
+- [17. Готовые системные архитектуры](17-reuse-first-systems.md)
 
 ## Карта причинных переходов (ретроспективная)
 
@@ -42,6 +43,7 @@ flowchart TD
  I --> J[AGI/ASI: автономность и опыт]
  J --> K1[AEM: отбор эталонов]
  K1 --> K2[AEM v2: bounded-memory C11]
+ K2 --> K3[Reuse-first: готовые runtime]
 ```
 
 [Матрица опыта и требований](EXPERIENCE.md) · [Шаблон следующего шага](STEP-TEMPLATE.md).

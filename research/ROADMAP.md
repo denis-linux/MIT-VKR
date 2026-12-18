@@ -21,3 +21,7 @@
 - [x] C11 AEM dense/stream, точная эквивалентность и cap выбора, Digits.
 - [x] Пилот отказа unknown на Digits (часть test нарушает порог, не годится для автономной авторизации).
 - [ ] Корпус реальных MiniAI-команд с непересекающимися семействами, typed verifier, hot/cold index, end-to-end CPU/Android бенчмарк.
+
+- [x] Обзор системных аналогов AIOS/StarPU/MemGPT/Voyager/RouteLLM/Ray/LinguaLinked/EdgeShard.
+- [ ] Сборка минимального baseline llama.cpp + SQLite FTS5 + AEM + проверенные инструменты; проверить версии, ресурсы, лицензии.
+- [ ] Сравнение с AIOS на Linux; сравнить AEM с eviction LRU/TinyLFU и full memory; HEFT/StarPU-inspired scheduling vs static после локального MVP.
