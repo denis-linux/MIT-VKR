@@ -38,3 +38,6 @@ flowchart TD
 Связь с [историей ВКР](../research-journey/README.md), [опытом](../research-journey/EXPERIENCE.md), [AGI](https://github.com/denis-linux/AGI) и [NeuroProcessor](https://github.com/denis-linux/neuroprocessor).
 
 Статус: документация и исследовательская гипотеза, не работающий физический кластер. Новые решения хранить в iterations/ отдельными датированными файлами; обновлять профильные документы, не удаляя исторические снимки. Разделять опыт, гипотезу и эксперимент.
+
+## AEM — адаптивная память опыта
+[Исследование и результаты](10-adaptive-experience-memory.md) · [Итерация 003](iterations/2026-12-18-003-vorontsov-adaptive-experience-memory.md) · [Пилот](../experiments/voron-memory/README.md).
